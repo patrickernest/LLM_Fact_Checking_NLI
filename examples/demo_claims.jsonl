@@ -1,0 +1,16 @@
+{"claim": "The Eiffel Tower was completed in 1889.", "evidence": ["Construction of the Eiffel Tower finished in March 1889, in time for the World's Fair.", "The tower is 330 metres tall."], "label": "Supported"}
+{"claim": "The Eiffel Tower was completed in 1925.", "evidence": ["Construction of the Eiffel Tower finished in March 1889, in time for the World's Fair.", "The tower is 330 metres tall."], "label": "Refuted"}
+{"claim": "Water boils at 100 degrees Celsius at sea level.", "evidence": ["At standard atmospheric pressure, the boiling point of water is 100 degrees Celsius."], "label": "Supported"}
+{"claim": "Water boils at 50 degrees Celsius at sea level.", "evidence": ["At standard atmospheric pressure, the boiling point of water is 100 degrees Celsius."], "label": "Refuted"}
+{"claim": "The city council approved the new bike lanes.", "evidence": ["On Tuesday the city council voted 7-2 to approve the bike lane plan."], "label": "Supported"}
+{"claim": "The city council approved the new bike lanes.", "evidence": ["On Tuesday the city council did not approve the bike lane plan, sending it back for review."], "label": "Refuted"}
+{"claim": "The company's revenue increased in 2023.", "evidence": ["Annual revenue rose 12% in 2023 compared with the previous year."], "label": "Supported"}
+{"claim": "The company's revenue decreased in 2023.", "evidence": ["Annual revenue rose 12% in 2023 compared with the previous year."], "label": "Refuted"}
+{"claim": "Mount Everest is the highest mountain above sea level.", "evidence": ["Mount Everest, at 8,849 metres, is Earth's highest mountain above sea level."], "label": "Supported"}
+{"claim": "Mount Everest is 5,000 metres tall.", "evidence": ["Mount Everest, at 8,849 metres, is Earth's highest mountain above sea level."], "label": "Refuted"}
+{"claim": "The museum is open on Mondays.", "evidence": ["The museum opens daily from 9am, including Mondays."], "label": "Supported"}
+{"claim": "The museum is open on Mondays.", "evidence": ["The museum is closed on Mondays and public holidays."], "label": "Refuted"}
+{"claim": "The bridge has never been closed to traffic.", "evidence": ["The bridge was closed to traffic for repairs in 2019."], "label": "Refuted"}
+{"claim": "The vaccine trial enrolled 30,000 participants.", "evidence": ["The phase 3 trial enrolled about 30,000 participants across 99 sites."], "label": "Supported"}
+{"claim": "The vaccine trial enrolled 3,000 participants.", "evidence": ["The phase 3 trial enrolled about 30,000 participants across 99 sites."], "label": "Refuted"}
+{"claim": "The author wrote three novels.", "evidence": ["She published three novels and a collection of short stories."], "label": "Supported"}
